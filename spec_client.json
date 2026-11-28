@@ -1,0 +1,52 @@
+{
+  "title": "R & L Heat and Air — Growth & Management Proposal",
+  "author": "Prepared for R & L Heat and Air",
+  "elements": [
+    {"type":"heading","text":"R & L Heat and Air","level":0},
+    {"type":"paragraph","text":"Website, Lead Generation & Business Management Proposal","style":"Heading2"},
+    {"type":"paragraph","text":"Prepared for: R & L Heat and Air  |  Service area: Southeast Kansas, Missouri, Oklahoma & Arkansas  |  Date: November 2026"},
+    {"type":"paragraph","text":"You do the heating and cooling. I run the system that gets you the call, tracks the job, bills the customer, and brings them back next season. Below is everything I can take off your plate, with clear monthly pricing."},
+    {"type":"heading","text":"What You Get — The Full Stack","level":1},
+
+    {"type":"table","header":["Service","What it does for you","Monthly"],"rows":[
+      ["1. Website + Lead Capture","A professional, mobile-friendly website customers can find on their phone. Click-to-call on every page, a request form that comes straight to you, Google Business Profile setup, and local SEO so you show up for \"HVAC near me.\"","$300 – $600"],
+      ["2. Work Order / Field Service","Jobs booked from your website go straight onto the schedule. Your tech sees the address, notes and job details on his phone. Status tracking, before/after photos, signature on site, invoices and card payment right on the truck.","$350 – $700"],
+      ["3. CRM / Lead Pipeline","Every potential customer tracked: new lead → contacted → estimate → follow-up → won → active customer. Automatic texts when a lead comes in, follow-ups when nobody replies, and check-ins after estimates. Nothing gets lost.","$150 – $250"],
+      ["4. Maintenance & Retention","A paid maintenance plan for your customers, automatic spring AC and fall furnace reminders, review requests after every job, and a referral program. This fills your slow seasons with recurring work.","$100 – $200"],
+      ["5. Bookkeeping Support","Monthly books in QuickBooks, clean year-end package for your CPA, invoicing and payment tracking, and sales tax tracking across KS / MO / AR. (Actual tax filing stays with a licensed CPA.)","$200 – $400"],
+      ["6. Ads & Extras","Google Ads / local service ads, Facebook & Instagram seasonal posts, truck decals and uniforms, a quarterly customer email, and a one-page monthly dashboard: leads, jobs and revenue.","$200 – $500"]
+    ],"colWidths":[110,290,80]},
+
+    {"type":"paragraph","text":"Note: software subscriptions (such as Jobber, Housecall Pro or QuickBooks) are billed directly at cost and are not marked up."},
+    {"type":"heading","text":"Simple Packages — Pick One","level":1},
+    {"type":"table","header":["Package","Includes","Your monthly cost"],"rows":[
+      ["Starter","Website, hosting, Google Business Profile, lead form","$300 / month"],
+      ["Growth","Everything in Starter + field service software + CRM + automated follow-ups","$600 / month"],
+      ["Operator","Everything in Growth + bookkeeping + ads management + monthly reporting","$900 / month"]
+    ],"colWidths":[90,300,90]},
+    {"type":"paragraph","text":"No long-term contract. Start with one package and move up whenever you're ready. One monthly invoice, one person to call."},
+    {"type":"heading","text":"What I Need From You to Get Started","level":1},
+    {"type":"paragraph","text":"To build this right and make it yours, I need the following from you. Nothing here is hard — it's mostly a short list of details and a few photos."},
+    {"type":"table","header":["Item","Why I need it","Details to provide"],"rows":[
+      ["Company name & logo","Branding on the site, truck and forms","Final business name, your logo file (or we design one), and brand colors if you have them"],
+      ["Slogan / tagline","The one line customers remember","Your preferred slogan, or approve the one I propose. Example: \"Heat in winter. Cool in summer.\""],
+      ["Services you actually offer","Accurate service pages and pricing","Full list of work you do: repair, install, maintenance, ductwork, indoor air, heat pumps — plus which ones you do NOT do"],
+      ["Service area","SEO and the service-area map","Exact towns, counties and zip codes you serve in KS / MO / AR / OK, and how far you'll travel"],
+      ["Phone numbers","Click-to-call and the 24/7 line","Main office number, after-hours emergency number, and whether they're the same"],
+      ["Email & domain","Professional email and site address","Preferred domain name (e.g. rlandheat.com) and the email address customers should use"],
+      ["Photos","Trust and proof you're real","Photos of you, your crew, your trucks, past jobs and finished work. Phone photos are fine — real beats stock every time"],
+      ["Reviews & credentials","Credibility that converts","Any Google/Facebook reviews, licenses, certifications, years in business, and insurance you want shown"],
+      ["Pricing & offers","Estimates and seasonal specials","Service call fee, typical price ranges, maintenance plan price, and any current specials you want to run"],
+      ["Business documents","Books and tax setup","Your EIN, bank + card accounts, last year's tax return, and any existing bookkeeping files"],
+      ["Payment setup","Getting paid on site","Which card processor you use (or help choosing one) and where you want funds deposited"]
+    ],"colWidths":[100,150,230]},
+    {"type":"heading","text":"First 30 Days — What Happens","level":1},
+    {"type":"table","header":["Week","Action"],"rows":[
+      ["1","Kickoff: collect the list above, confirm package, secure domain and email"],
+      ["2","Build and launch the website, set up Google Business Profile and lead form"],
+      ["3","Set up field service software + CRM, build the automations, train you and your tech"],
+      ["4","Turn on review requests and maintenance reminders, connect bookkeeping, deliver first monthly dashboard"]
+    ],"colWidths":[60,420]},
+    {"type":"paragraph","text":"Questions or ready to start? Call or text me directly: 417-658-2706."}
+  ]
+}
