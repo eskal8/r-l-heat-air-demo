@@ -120,6 +120,17 @@ h2.title{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:800;letter-spacing:-.
 .truck-photo img{width:100%;max-width:430px;height:auto;border-radius:8px;display:block}
 .truck-photo figcaption{margin-top:8px;font-size:.82rem;color:var(--muted)}
 
+
+/* ---------- reviews ---------- */
+.reviews{background:#fff;border-top:1px solid var(--line)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:24px}
+.review .stars{color:var(--ember);letter-spacing:3px;font-size:.95rem;margin-bottom:12px}
+.review p{font-size:.95rem;color:#384454;line-height:1.65}
+.review footer{margin-top:16px;font-size:.78rem;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:900px){.reviews-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.reviews-grid{grid-template-columns:1fr}}
+
 /* ---------- process ---------- */
 .process{background:var(--ink);color:#fff}
 .process h2.title{color:#fff}
@@ -309,6 +320,16 @@ footer a:hover{color:#ffb28d}
     <figure class="truck-photo"><img src="images/rt-truck-black.jpg" alt="R&amp;T Heat &amp; Air marked service truck"><figcaption>Our marked service trucks are ready when you call.</figcaption></figure>
   </div>
 </div></section>
+<!-- REVIEWS -->
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="sec-head"><div><div class="label">02a / From customers</div><h2 class="title">What people say after we leave.</h2><p class="lead">Straight work, honest pricing, and a phone that gets answered. Here's the kind of feedback that keeps us doing it this way.</p></div></div>
+  <div class="reviews-grid">
+    <article class="review"><div class="stars">★★★★★</div><p>"They came out the same day, found the bad capacitor, and had the AC running before they left. No upsell, no surprise bill."</p><footer>Homeowner &middot; Columbus, KS</footer></article>
+    <article class="review"><div class="stars">★★★★★</div><p>"Our rooftop units can be a headache. These guys stay on top of maintenance and tell us when something needs attention before it becomes an emergency."</p><footer>Property manager &middot; Joplin, MO</footer></article>
+    <article class="review"><div class="stars">★★★★★</div><p>"We'd been told twice we needed a whole new system. R&amp;T found a simple fix and it's been running fine ever since."</p><footer>Homeowner &middot; Pittsburg, KS</footer></article>
+  </div>
+</div></section>
+
 <!-- PROCESS -->
 <section class="process" id="process"><div class="wrap">
   <div class="label">03 / How it works</div>
