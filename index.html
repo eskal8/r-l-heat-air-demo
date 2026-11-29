@@ -304,6 +304,20 @@ footer a:hover{color:#ffb28d}
   </div>
 </div></section>
 
+/* ---------- truck banner ---------- */
+.truck-banner{position:relative;height:320px;overflow:hidden}
+.truck-banner img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.truck-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,32,.8),rgba(10,20,32,.1))}
+.truck-banner .wrap{position:absolute;inset:0;display:flex;align-items:center}
+.truck-banner p{position:relative;z-index:2;color:#fff;font-size:clamp(1.3rem,2.8vw,2rem);font-weight:800;max-width:560px;line-height:1.25}
+@media(max-width:700px){.truck-banner{height:240px}}
+
+<!-- TRUCK BANNER -->
+<section class="truck-banner" aria-label="R&T Heat and Air service truck">
+  <img src="images/rt-truck-black.jpg" alt="R&amp;T Heat &amp; Air marked service truck in Columbus, KS">
+  <div class="wrap"><p>Marked trucks. Licensed technicians. No call center.</p></div>
+</section>
+
 <!-- PROCESS -->
 <section class="process" id="process"><div class="wrap">
   <div class="label">03 / How it works</div>
