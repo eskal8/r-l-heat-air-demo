@@ -115,6 +115,11 @@ h2.title{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:800;letter-spacing:-.
 .quote{margin-top:26px;padding:18px 22px;background:var(--paper);border-left:3px solid var(--ember);border-radius:0 6px 6px 0;font-size:.95rem;color:#384454}
 .quote small{display:block;color:var(--muted);margin-top:8px;font-size:.82rem}
 
+
+.truck-photo{margin:22px 0 0}
+.truck-photo img{width:100%;max-width:430px;height:auto;border-radius:8px;display:block}
+.truck-photo figcaption{margin-top:8px;font-size:.82rem;color:var(--muted)}
+
 /* ---------- process ---------- */
 .process{background:var(--ink);color:#fff}
 .process h2.title{color:#fff}
@@ -302,22 +307,8 @@ footer a:hover{color:#ffb28d}
     </ul>
     <div class="quote">"Our oldest unit is from 1998 and the boys have kept it running through three winters. They've never once tried to talk us into a replacement we didn't need."<small>&mdash; A customer in Pittsburg, KS</small></div>
   </div>
+    <figure class="truck-photo"><img src="images/rt-truck-black.jpg" alt="R&amp;T Heat &amp; Air marked service truck"><figcaption>Our marked service trucks are ready when you call.</figcaption></figure>
 </div></section>
-
-/* ---------- truck banner ---------- */
-.truck-banner{position:relative;height:320px;overflow:hidden}
-.truck-banner img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
-.truck-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,32,.8),rgba(10,20,32,.1))}
-.truck-banner .wrap{position:absolute;inset:0;display:flex;align-items:center}
-.truck-banner p{position:relative;z-index:2;color:#fff;font-size:clamp(1.3rem,2.8vw,2rem);font-weight:800;max-width:560px;line-height:1.25}
-@media(max-width:700px){.truck-banner{height:240px}}
-
-<!-- TRUCK BANNER -->
-<section class="truck-banner" aria-label="R&T Heat and Air service truck">
-  <img src="images/rt-truck-black.jpg" alt="R&amp;T Heat &amp; Air marked service truck in Columbus, KS">
-  <div class="wrap"><p>Marked trucks. Licensed technicians. No call center.</p></div>
-</section>
-
 <!-- PROCESS -->
 <section class="process" id="process"><div class="wrap">
   <div class="label">03 / How it works</div>
