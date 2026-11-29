@@ -1,0 +1,405 @@
+{
+ "title": "R&T Heat and Air — Internal Ops & Cost Sheet",
+ "author": "Internal working document",
+ "elements": [
+  {
+   "type": "heading",
+   "text": "R&T Heat and Air — Internal Ops Sheet",
+   "level": 0
+  },
+  {
+   "type": "paragraph",
+   "text": "PRIVATE — working document for you, not for the client. Covers what you build, what you maintain, your real costs, and the full get-him-live checklist."
+  },
+  {
+   "type": "heading",
+   "text": "1. Your Revenue & True Costs by Package",
+   "level": 1
+  },
+  {
+   "type": "paragraph",
+   "text": "Assumes you remain the operator/admin and he pays you the management fee on top of software billed at cost."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Package",
+    "You charge",
+    "Your costs",
+    "Your take / mo",
+    "Build time"
+   ],
+   "rows": [
+    [
+     "Starter",
+     "$300",
+     "$0 — he pays domain + email direct",
+     "$300",
+     "4–6 hrs"
+    ],
+    [
+     "Growth",
+     "$600",
+     "$0 — he pays Jobber/Housecall direct",
+     "$600",
+     "10–14 hrs"
+    ],
+    [
+     "Operator",
+     "$900",
+     "$0 — he pays QuickBooks + ad spend direct",
+     "$900",
+     "16–22 hrs"
+    ]
+   ],
+   "colWidths": [
+    75,
+    75,
+    110,
+    80,
+    70
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "CLEAN MODEL: he pays EVERY software and vendor bill directly in his own name — domain, Google Workspace, Jobber/Housecall Pro, QuickBooks, ad spend. You collect only the flat management fee. That means zero pass-through accounting, no markup arguments, and no software price increases eating your margin. Your revenue is the full package fee."
+  },
+  {
+   "type": "heading",
+   "text": "2. One-Time Setup Costs You Cover",
+   "level": 1
+  },
+  {
+   "type": "table",
+   "header": [
+    "Item",
+    "Who pays",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Domain (rtheatandair.com or similar)",
+     "His cost (~$15/yr)",
+     "He buys it — but YOU should control the account, decide ownership first"
+    ],
+    [
+     "Professional email (Google Workspace)",
+     "His cost ($6–14/user/mo)",
+     "Set up in his name, you keep admin access"
+    ],
+    [
+     "Website hosting",
+     "$0",
+     "GitHub Pages or Netlify free tier is enough for this site"
+    ],
+    [
+     "Stock photos",
+     "$0",
+     "Already have 5 licensed Pexels photos + the owner portrait in the demo"
+    ],
+    [
+     "Logo design",
+     "$0 if you design it",
+     "Your skill set — bill it as part of setup or a one-time $150–300 design fee"
+    ],
+    [
+     "Business cards / truck decals / uniforms",
+     "Your print cost",
+     "You're a print shop — this is a natural upsell with real margin"
+    ]
+   ],
+   "colWidths": [
+    160,
+    110,
+    210
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "3. What You Have to Build",
+   "level": 1
+  },
+  {
+   "type": "table",
+   "header": [
+    "Deliverable",
+    "Build effort",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Live website on his domain",
+     "Done — demo is live",
+     "Move from GitHub demo URL to his real domain; swap placeholder towns/prices for his real ones"
+    ],
+    [
+     "Lead form with real delivery",
+     "1–2 hrs",
+     "Formspree, Netlify Forms, or native form in Jobber — must email + text him instantly"
+    ],
+    [
+     "Google Business Profile",
+     "2–3 hrs",
+     "Claim, verify (postcard/video), hours, service area, photos, review link"
+    ],
+    [
+     "Field service software",
+     "4–6 hrs",
+     "Pick one, build job types + price book, add his services, connect website to scheduler"
+    ],
+    [
+     "CRM + automations",
+     "3–5 hrs",
+     "Pipeline stages, instant-lead alert, 24h follow-up, estimate check-in, review request"
+    ],
+    [
+     "Maintenance reminders",
+     "2 hrs",
+     "Seasonal SMS/email campaigns and the maintenance plan offer"
+    ],
+    [
+     "Bookkeeping setup",
+     "2–4 hrs",
+     "QuickBooks chart of accounts, connect bank/card, sales tax settings for KS/MO/AR"
+    ],
+    [
+     "Monthly report template",
+     "1 hr",
+     "One-page dashboard: leads, close rate, jobs, revenue, reviews"
+    ]
+   ],
+   "colWidths": [
+    160,
+    80,
+    240
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "4. What You Have to Maintain (Monthly)",
+   "level": 1
+  },
+  {
+   "type": "table",
+   "header": [
+    "Task",
+    "Time / mo",
+    "Cadence"
+   ],
+   "rows": [
+    [
+     "Website updates (offers, hours, photos)",
+     "30–60 min",
+     "As needed / monthly"
+    ],
+    [
+     "Hosting + domain + email monitoring",
+     "15 min",
+     "Monthly"
+    ],
+    [
+     "CRM pipeline review + stuck-deal follow-up",
+     "30–45 min",
+     "Weekly, 10 min"
+    ],
+    [
+     "Automation check (are texts/emails going out?)",
+     "15 min",
+     "Monthly"
+    ],
+    [
+     "Bookkeeping categorization + reconciliation",
+     "2–3 hrs",
+     "Monthly"
+    ],
+    [
+     "Ads management (if Operator tier)",
+     "1–2 hrs",
+     "Weekly check + monthly tweaks"
+    ],
+    [
+     "Monthly dashboard",
+     "30 min",
+     "Monthly"
+    ],
+    [
+     "Google Business Profile posts + review replies",
+     "30 min",
+     "Weekly / as reviews arrive"
+    ]
+   ],
+   "colWidths": [
+    280,
+    80,
+    120
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Budget 3–5 hrs/month at Growth, 5–8 hrs/month at Operator. Protect this — the moment it consumes more, raise the price or cut a service."
+  },
+  {
+   "type": "heading",
+   "text": "5. Get-Him-Live Checklist (Everything He Needs)",
+   "level": 1
+  },
+  {
+   "type": "table",
+   "header": [
+    "#",
+    "Item",
+    "Owner",
+    "Status"
+   ],
+   "rows": [
+    [
+     "1",
+     "Decide WHO OWNS the domain and accounts (you or him) — settle this first",
+     "Both",
+     "DECIDE"
+    ],
+    [
+     "2",
+     "Buy domain: rtheatandair.com or similar",
+     "You / him",
+     "TODO"
+    ],
+    [
+     "3",
+     "Set up Google Workspace email: info@ and owner@",
+     "You",
+     "TODO"
+    ],
+    [
+     "4",
+     "Point domain at the live site (GitHub Pages custom domain or Netlify)",
+     "You",
+     "TODO"
+    ],
+    [
+     "5",
+     "Replace demo placeholders: exact towns, real prices, real offers",
+     "Him provides",
+     "TODO"
+    ],
+    [
+     "6",
+     "Collect logo, slogan, service list, service area, photos",
+     "Him provides",
+     "TODO"
+    ],
+    [
+     "7",
+     "Confirm main + emergency phone numbers",
+     "Him provides",
+     "DONE — 316-249-5869"
+    ],
+    [
+     "8",
+     "Claim & verify Google Business Profile",
+     "You",
+     "TODO"
+    ],
+    [
+     "9",
+     "Install lead form with instant email + SMS alert",
+     "You",
+     "TODO"
+    ],
+    [
+     "10",
+     "Choose field service software (Jobber / Housecall Pro)",
+     "You recommend, he approves",
+     "TODO"
+    ],
+    [
+     "11",
+     "Build job types, price book, service area in the software",
+     "You",
+     "TODO"
+    ],
+    [
+     "12",
+     "Connect website form → software scheduler",
+     "You",
+     "TODO"
+    ],
+    [
+     "13",
+     "Build CRM pipeline + follow-up automations",
+     "You",
+     "TODO"
+    ],
+    [
+     "14",
+     "Set up review request after completed jobs",
+     "You",
+     "TODO"
+    ],
+    [
+     "15",
+     "Set up maintenance-plan reminders (spring/fall)",
+     "You",
+     "TODO"
+    ],
+    [
+     "16",
+     "QuickBooks setup + connect bank/card + sales tax for multi-state",
+     "You + his CPA",
+     "TODO"
+    ],
+    [
+     "17",
+     "Card processor for on-site payment",
+     "You recommend",
+     "TODO"
+    ],
+    [
+     "18",
+     "Design truck decals, business cards, uniforms",
+     "You",
+     "TODO"
+    ],
+    [
+     "19",
+     "Train him + tech on the software (one session)",
+     "You",
+     "TODO"
+    ],
+    [
+     "20",
+     "Deliver first monthly dashboard",
+     "You",
+     "TODO"
+    ]
+   ],
+   "colWidths": [
+    25,
+    245,
+    110,
+    100
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "6. Watch-Outs",
+   "level": 1
+  },
+  {
+   "type": "paragraph",
+   "text": "Licensing & sales tax: KS, MO, AR and OK each have their own contractor licensing and tax rules. Keep books clean and hand them to a CPA — do not promise compliance you're not licensed to give. You are not a CPA; do not file his taxes."
+  },
+  {
+   "type": "paragraph",
+   "text": "Account ownership: if you pay for the domain and email, keep them in an account you control, or you'll lose them if the relationship ends. Get this agreed in writing now."
+  },
+  {
+   "type": "paragraph",
+   "text": "Scope creep: the package list is the boundary. Anything outside it (new pages, extra integrations, ad creative) is a separate one-time fee."
+  },
+  {
+   "type": "paragraph",
+   "text": "His real photo is soft/dated — suggest a retake in daylight against a plain wall. It's a quick win for how professional the whole site feels."
+  }
+ ]
+}
